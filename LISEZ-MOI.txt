@@ -1,0 +1,75 @@
+═══════════════════════════════════════════════════════
+  RENACA Bénin — Redesign v1.0
+  Instructions de mise en route
+═══════════════════════════════════════════════════════
+
+STRUCTURE DU PROJET
+───────────────────
+renaca-benin-redesign/
+├── index.html                    ← Page d'accueil
+├── LISEZ-MOI.txt                 ← Ce fichier
+├── assets/
+│   ├── css/style.css
+│   ├── js/app.js
+│   └── images/                  ← ⚠ Images à télécharger (voir ci-dessous)
+│       └── logo-renaca.png      ← Déjà présent
+├── a-propos/          (11 pages)
+├── notre-offre/       (3 pages)
+├── nos-caisses/       (9 pages)
+├── opportunites/      (3 pages)
+├── blog/              (2 pages)
+├── publications/      (2 pages)
+└── contact/           (3 pages)
+
+TOTAL : 33 pages HTML
+
+═══════════════════════════════════════════════════════
+⚠  IMAGES À TÉLÉCHARGER MANUELLEMENT
+   (réseau bloqué côté génération)
+═══════════════════════════════════════════════════════
+Téléchargez ces images depuis renacabenin.org
+et placez-les dans  assets/images/
+
+  renaca-realisations-10.png   → /images/2025/07/09/
+  whytochooseus6.jpg           → /images/2025/09/03/
+  renaca-realisations-3.jpg    → /images/2025/05/17/
+  renaca-realisations-9.png    → /images/2025/07/09/
+  facade-siege-renaca2.jpeg    → /images/2025/08/27/
+  renaca-realisations-4.jpg    → /images/2025/05/17/
+  renaca-realisations-5.jpg    → /images/2025/05/17/
+  formation-comptable-mini.jpg → /images/2025/09/03/
+  formation-elus-mini.jpg      → /images/2025/09/03/
+  ag-caveca-hinvi-mini.jpg     → /images/2025/09/03/
+  renaca-client-genevieve-adjai.jpg  → /images/2025/05/11/
+  renaca-client-bio-wari.jpg         → /images/2025/05/11/
+  renaca-client-pascaline-aizanssi.jpg → /images/2025/05/11/
+  renaca-ptner-lovesse.jpg     → /images/2025/05/11/
+  renaca-ptner-adechi.jpg      → /images/2025/05/11/
+  ptner-fnm.jpg                → /images/2025/05/11/
+  ptner-giz.jpg                → /images/2025/05/11/
+  ptner-afraca.jpg             → /images/2025/05/11/
+  ptner-grameen-foundation.jpg → /images/2025/05/11/
+  ptner-sos-faim.jpg           → /images/2025/05/11/
+  ptner-enabel.jpg             → /images/2025/05/11/
+  ptner-pamiga.jpg             → /images/2025/05/11/
+  ptner-danida.jpg             → /images/2025/05/11/
+  ptner-bgfi.jpg               → /images/2025/05/11/
+  ptner-boa-benin.jpg          → /images/2025/05/11/
+  ptner-nsia-banque.jpg        → /images/2025/05/11/
+  ptner-bsic.jpg               → /images/2025/05/11/
+  ptner-africaine-assusrance.jpg → /images/2025/05/11/
+  ptner-nsia-assur.jpg         → /images/2025/05/11/
+  ptner-sunu.jpg               → /images/2025/05/11/
+
+Conseil rapide : dans votre navigateur, ouvrez
+https://www.renacabenin.org puis faites
+Ctrl+S > "Page Web, fichiers seulement" pour
+récupérer toutes les images d'un coup.
+
+═══════════════════════════════════════════════════════
+LANCEMENT EN LOCAL
+═══════════════════════════════════════════════════════
+Placez le dossier dans votre serveur local :
+  → /var/www/html/tests/renaca-benin-redesign/
+  → http://localhost/tests/renaca-benin-redesign/
+
